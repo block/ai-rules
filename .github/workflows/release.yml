@@ -22,14 +22,14 @@ jobs:
       contents: write
     steps:
       - name: Download all artifacts
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v4.3.0
         with:
           path: artifacts
           pattern: ai-rules-*
           merge-multiple: true
 
       - name: Create Release
-        uses: ncipollo/release-action@bcfe5470707e8832e12347755757cec0eb3c22af
+        uses: ncipollo/release-action@v1.18.0
         with:
           artifacts: artifacts/*
           token: ${{ secrets.GITHUB_TOKEN }}

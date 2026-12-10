@@ -32,7 +32,7 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v4.4.0
         with:
           ref: ${{ inputs.git_ref }}
 
@@ -77,7 +77,7 @@ jobs:
         shell: bash
 
       - name: Upload artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v4.6.2
         with:
           name: ai-rules-${{ steps.version.outputs.version }}-${{ matrix.target }}
           path: ai-rules-${{ steps.version.outputs.version }}-${{ matrix.target }}.tar.gz*
